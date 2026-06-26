@@ -1,4 +1,9 @@
-import { Cpu, Chrome, Sparkles, CreditCard } from "lucide-react";
+import {
+  Cpu,
+  Globe,
+  Sparkles,
+  CreditCard,
+} from "lucide-react";
 
 const companies = [
   {
@@ -7,7 +12,7 @@ const companies = [
   },
   {
     name: "Google",
-    icon: Chrome,
+    icon: Globe,
   },
   {
     name: "OpenAI",

@@ -1,8 +1,8 @@
 import {
-  Github,
-  Linkedin,
-  Twitter,
   Mail,
+  Globe,
+  Send,
+  Briefcase,
 } from "lucide-react";
 
 const Footer = () => {
