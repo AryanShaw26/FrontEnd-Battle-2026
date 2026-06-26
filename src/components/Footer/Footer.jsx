@@ -7,47 +7,65 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="relative mt-24" id ="contact">
+    <footer className="relative mt-24" id="contact">
 
       {/* CTA */}
 
       <section className="section">
 
-        <div className="rounded-[40px] bg-primary text-white p-12 lg:p-20 shadow-2xl">
+        <div className="rounded-[40px] bg-primary p-12 text-white shadow-2xl lg:p-20">
 
           <div className="max-w-3xl">
 
-            <span className="rounded-full bg-secondary px-4 py-2 text-dark font-semibold">
+            <span className="rounded-full bg-secondary px-4 py-2 font-semibold text-dark">
               START TODAY
             </span>
 
             <h2 className="mt-8 text-5xl font-black leading-tight">
-
               Ready to automate
               <br />
               your business?
-
             </h2>
 
-            <p className="mt-6 text-lg text-gray-200">
-
-              Join thousands of businesses using AIFlow
-              to automate workflows and boost productivity.
-
+            <p className="mt-6 text-lg leading-8 text-gray-200">
+              Join thousands of businesses using AIFlow to automate
+              workflows and boost productivity.
             </p>
 
-            <div className="mt-10 flex gap-5 flex-wrap">
+            <div className="mt-10 flex flex-wrap gap-5">
 
-              <button className="rounded-xl bg-secondary px-8 py-4 font-bold text-dark hover:scale-105 transition">
-
+              <button
+                className="
+                  rounded-xl
+                  bg-secondary
+                  px-8
+                  py-4
+                  font-bold
+                  text-dark
+                  transition-all
+                  duration-300
+                  hover:scale-105
+                  hover:shadow-lg
+                "
+              >
                 Start Free Trial
-
               </button>
 
-              <button className="rounded-xl border border-white px-8 py-4 hover:bg-white hover:text-primary transition">
-
+              <button
+                className="
+                  rounded-xl
+                  border
+                  border-white
+                  px-8
+                  py-4
+                  transition-all
+                  duration-300
+                  hover:bg-white
+                  hover:text-primary
+                  hover:scale-105
+                "
+              >
                 Contact Sales
-
               </button>
 
             </div>
@@ -62,24 +80,19 @@ const Footer = () => {
 
       <section className="section py-20">
 
-        <div className="grid lg:grid-cols-4 gap-12">
+        <div className="grid gap-12 lg:grid-cols-4">
 
           {/* Logo */}
 
           <div>
 
-            <h2 className="text-3xl font-heading font-bold text-primary">
-
+            <h2 className="font-heading text-3xl font-bold text-primary">
               AIFlow
-
             </h2>
 
-            <p className="mt-5 text-gray-600 leading-8">
-
-              Modern AI automation platform
-              helping businesses build
+            <p className="mt-5 leading-8 text-gray-600">
+              Modern AI automation platform helping businesses build
               intelligent workflows.
-
             </p>
 
           </div>
@@ -88,21 +101,27 @@ const Footer = () => {
 
           <div>
 
-            <h3 className="font-bold mb-6">
-
+            <h3 className="mb-6 font-bold">
               Company
-
             </h3>
 
             <ul className="space-y-3 text-gray-600">
 
-              <li>About</li>
+              <li className="cursor-pointer hover:text-primary">
+                About
+              </li>
 
-              <li>Careers</li>
+              <li className="cursor-pointer hover:text-primary">
+                Careers
+              </li>
 
-              <li>Blog</li>
+              <li className="cursor-pointer hover:text-primary">
+                Blog
+              </li>
 
-              <li>Contact</li>
+              <li className="cursor-pointer hover:text-primary">
+                Contact
+              </li>
 
             </ul>
 
@@ -112,45 +131,61 @@ const Footer = () => {
 
           <div>
 
-            <h3 className="font-bold mb-6">
-
+            <h3 className="mb-6 font-bold">
               Resources
-
             </h3>
 
             <ul className="space-y-3 text-gray-600">
 
-              <li>Documentation</li>
+              <li className="cursor-pointer hover:text-primary">
+                Documentation
+              </li>
 
-              <li>API</li>
+              <li className="cursor-pointer hover:text-primary">
+                API
+              </li>
 
-              <li>Pricing</li>
+              <li className="cursor-pointer hover:text-primary">
+                Pricing
+              </li>
 
-              <li>Help Center</li>
+              <li className="cursor-pointer hover:text-primary">
+                Help Center
+              </li>
 
             </ul>
 
           </div>
 
-          {/* Social */}
+          {/* Connect */}
 
           <div>
 
-            <h3 className="font-bold mb-6">
-
+            <h3 className="mb-6 font-bold">
               Connect
-
             </h3>
 
             <div className="flex gap-5">
 
-              <Github className="cursor-pointer hover:text-primary transition"/>
+              <Globe
+                size={22}
+                className="cursor-pointer transition hover:text-primary hover:scale-110"
+              />
 
-              <Linkedin className="cursor-pointer hover:text-primary transition"/>
+              <Briefcase
+                size={22}
+                className="cursor-pointer transition hover:text-primary hover:scale-110"
+              />
 
-              <Twitter className="cursor-pointer hover:text-primary transition"/>
+              <Send
+                size={22}
+                className="cursor-pointer transition hover:text-primary hover:scale-110"
+              />
 
-              <Mail className="cursor-pointer hover:text-primary transition"/>
+              <Mail
+                size={22}
+                className="cursor-pointer transition hover:text-primary hover:scale-110"
+              />
 
             </div>
 
@@ -158,18 +193,14 @@ const Footer = () => {
 
         </div>
 
-        <div className="mt-16 border-t pt-8 flex flex-col md:flex-row justify-between items-center">
+        <div className="mt-16 flex flex-col items-center justify-between border-t pt-8 md:flex-row">
 
           <p className="text-gray-500">
-
             © 2026 AIFlow. All rights reserved.
-
           </p>
 
-          <p className="text-gray-500 mt-4 md:mt-0">
-
+          <p className="mt-4 text-gray-500 md:mt-0">
             Built with React & Tailwind CSS
-
           </p>
 
         </div>
